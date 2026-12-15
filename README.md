@@ -193,6 +193,7 @@ Key preparation steps included:
 ### Publishing Trends
 
 ![Publishing Trends](images/Pivot_Tables/Publishing_Trends.png)
+![Publishing Trends](images/Pivot_Tables/Publishing_Trends_1.png)
 
 ### Average Views by Title Length
 
